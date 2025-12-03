@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header {
+    width: 100vw;
+    height: 100vh;
+    background: linear-gradient(180deg, rgba(0,0,0,0.8), rgba(0,0,0,0.2)), url("background.jpg") no-repeat center center/cover;
+}
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 8vh;
+}
+#logo{
+    width: 25vw;
+    height: 8vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 3em;
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-style: normal;
+}
+span{
+    color: rgb(85, 213, 218);
+}
+#menu{
+    width: 60vw;
+    height: 8vh;
+    font-size: 1.1em;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: white;
+}
+#menu a {
+    color: white;
+    text-decoration: none;
+    position: relative;
+    transition: 0.5s ease-in-out
+}
+#menu a:before{
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 0%;
+    height: 100%;
+    transition: 0.3s linear;
+    border-bottom: 3px solid rgb(85, 213, 218);
+}
+#menu a:hover:before{
+    width: 100%;
+}
+#menu a:hover {
+    font-size: 1.3em;
+}
+#register{
+   width: 15vw;
+    height: 8vh;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+button{
+    height: 4vh;
+    width: 8vw;
+    font-size: 15px;
+    border-radius: 8px;
+    color: white;
+    background-color: rgb(85, 213, 218);
+    border: none;
+}
+button:hover{
+    background: transparent;
+    border: 2px solid rgb(85, 213, 218);
+    height: 4.5vh;
+    width: 8.5vw;
+    font-size: 16px;
+}
+section{
+   max-width: 650px;
+   position: absolute;
+   top: 50%;
+   left: 50%;
+   transform: translate(-50%, -50%);
+   text-align: center;
+   color: white;
+}
+#cont1{
+    font-size: 1.2em;
+    color: white;
+    letter-spacing: 5px;
+}
+h1{
+    font-size: 3.5em;
+}
+section a{
+    text-decoration: none;
+    background: rgb(85, 213, 218);
+    color: white;
+    padding: 10px 20px;
+    letter-spacing: 5px;
+    border-radius: 5px;
+}
+section a:hover{
+    background: transparent;
+    border: 2px solid rgb(85, 213, 218);
+}
